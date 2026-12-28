@@ -68,3 +68,5 @@ mongoose.connect(process.env.DB_URI)
     console.error('Gagal terhubung:', err.message);
     process.exit(1);
   });
+
+  module.exports = app;
